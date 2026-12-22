@@ -1,3 +1,11 @@
+@font-face {
+  font-family: "Saira";
+  font-style: normal;
+  font-weight: 100 900;
+  font-stretch: 50% 125%;
+  font-display: swap;
+  src: url("/assets/fonts/saira-latin-wdth-normal.woff2") format("woff2");
+}
 :root {
   /* Strata theme, dark (brand/themes/strata.css, .theme-strata). Crimson #E04153 lives only in the logo art. */
   --st-bg: #0b0c0e;
@@ -10,8 +18,8 @@
   --st-accent-text: #f6f3ee;
   --st-secondary-border: #f6f3ee;
   --st-focus: #ffc024;
-  /* Archivo is used if installed; no web fonts are loaded. */
-  --st-font-display: "Archivo", "Helvetica Neue", Arial, "Segoe UI", system-ui, sans-serif;
-  --st-font-body: "Archivo", "Helvetica Neue", Arial, "Segoe UI", system-ui, sans-serif;
+  /* Saira (self-hosted, brand/themes/strata.css): display and body. */
+  --st-font-display: "Saira", "Arial Narrow", sans-serif;
+  --st-font-body: "Saira", "Helvetica Neue", Arial, sans-serif;
   color-scheme: dark;
 }
