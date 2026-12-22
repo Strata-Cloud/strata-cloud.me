@@ -1,8 +1,25 @@
+@font-face {
+  font-family: "Saira";
+  font-style: normal;
+  font-weight: 100 900;
+  font-stretch: 50% 125%;
+  font-display: swap;
+  src: url("/assets/fonts/saira-latin-wdth-normal.woff2") format("woff2");
+}
 :root {
-  --brand-primary: #17304F;
-  --brand-accent: #3FA7D6;
-  --brand-bg: #F5F8FB;
-  --brand-text: #17304F;
-  --font-heading: 'Barlow', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-  --font-body: 'Barlow', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  /* Strata theme, dark (brand/themes/strata.css, .theme-strata). Crimson #E04153 lives only in the logo art. */
+  --st-bg: #0b0c0e;
+  --st-surface-2: #1a1d21;
+  --st-border: #2e3339;
+  --st-text: #f6f3ee;
+  --st-text-2: #b8b6b1;
+  --st-accent: #f6f3ee;
+  --st-accent-ink: #16171a;
+  --st-accent-text: #f6f3ee;
+  --st-secondary-border: #f6f3ee;
+  --st-focus: #ffc024;
+  /* Saira (self-hosted, brand/themes/strata.css): display and body. */
+  --st-font-display: "Saira", "Arial Narrow", sans-serif;
+  --st-font-body: "Saira", "Helvetica Neue", Arial, sans-serif;
+  color-scheme: dark;
 }
